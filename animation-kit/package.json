@@ -1,0 +1,27 @@
+{
+  "name": "animation-kit",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts --no-open",
+    "check": "tsc --noEmit",
+    "compositions": "remotion compositions src/index.ts",
+    "still": "remotion still src/index.ts AnimationDemo out/preview.png --frame=60",
+    "render": "remotion render src/index.ts AnimationDemo out/demo.mp4"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/cli": "4.0.550",
+    "@remotion/three": "4.0.550",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.550",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "@types/three": "0.183.1",
+    "typescript": "5.9.3"
+  }
+}
