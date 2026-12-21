@@ -10,3 +10,7 @@
 [给 Claude 的下载与测试请求](animation-kit/CLAUDE-TEST.md)
 
 安装依赖需要访问 npm，渲染还需要可用的 Chromium 浏览器。具体操作见工具包说明。
+
+## B2 建筑外立面及屋面建模
+
+[打开 B2 项目资料与 Opus 任务说明](projects/B2-facade/README.md)

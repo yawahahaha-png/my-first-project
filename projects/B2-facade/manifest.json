@@ -1,0 +1,24 @@
+{
+  "archive": {
+    "name": "B2-facade-inputs.zip",
+    "bytes": 2640421,
+    "sha256": "8810f56e44f85769c131575f00325cce53205729bca9d1eaecdbf6daa71255cc"
+  },
+  "files": [
+    {
+      "name": "A-B2-101~平面图_t3.dxf",
+      "bytes": 29947396,
+      "sha256": "40f1e2110033f7a5f45b79952a643c8ada927a4f10bd529228624e057049065f"
+    },
+    {
+      "name": "A-B2-201~立面图_t3.dxf",
+      "bytes": 3118438,
+      "sha256": "e19555620fde73f90fff7d57653a3ff69ae6a7258c260bfb44936c82f4b333f1"
+    },
+    {
+      "name": "B2外立面模型生成.txt",
+      "bytes": 497,
+      "sha256": "715ae47787b18625fbc423e001a7e19804c4e89c61f14315cf2c9ff9fe206bd1"
+    }
+  ]
+}
